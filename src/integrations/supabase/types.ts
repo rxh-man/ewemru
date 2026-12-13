@@ -39,6 +39,7 @@ export type Database = {
           usn: string
           week_of_submission: string | null
         }
+        ComputedFields: never
         Insert: {
           acc_no?: string | null
           action_required?: string | null
@@ -100,6 +101,7 @@ export type Database = {
           updated_at: string
           username: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -145,6 +147,7 @@ export type Database = {
           updated_at: string
           utility: string
         }
+        ComputedFields: never
         Insert: {
           acc_no?: string | null
           action_required?: string | null
@@ -218,6 +221,7 @@ export type Database = {
           utility: string | null
           week_label: string | null
         }
+        ComputedFields: never
         Insert: {
           area?: string | null
           building_name?: string | null
@@ -286,6 +290,7 @@ export type Database = {
           visited_at: string
           wrong_fields: string | null
         }
+        ComputedFields: never
         Insert: {
           completed_date?: string | null
           created_at?: string
@@ -339,6 +344,7 @@ export type Database = {
           surveyor_remarks: string | null
           week_of_submission: string | null
         }
+        ComputedFields: never
         Insert: {
           acc_no?: string | null
           action_required?: string | null
